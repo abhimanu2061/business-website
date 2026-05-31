@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>Admin Panel</h2>
+
+        <button onclick="toggleDarkMode()">
+            🌙 Dark Mode
+        </button>
+
+        <a href="#" onclick="logout()">Logout</a>
+
+        <div class="stats">
+            <p>Total Items: <span id="totalItems">0</span></p>
+        </div>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main">
+
+        <h1>Manage Services</h1>
+
+        <input type="text" id="title" placeholder="Title">
+        <input type="text" id="category" placeholder="Category">
+        <input type="text" id="image" placeholder="Image URL">
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <button onclick="addItem()">Add / Update</button>
+
+        <hr>
+
+        <input type="text" id="search" placeholder="Search..." onkeyup="searchItems()">
+
+        <select id="filter" onchange="filterItems()">
+            <option value="all">All</option>
+            <option value="Technology">Technology</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Business">Business</option>
+        </select>
+
+        <div id="output"></div>
+
+    </div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
